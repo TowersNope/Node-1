@@ -6,3 +6,6 @@ Archive: cicada_v2_release.zip
 
 stage_02: check bot / audio
 
+
+## Report
+Submit decoded token in Issues with tag `NODE-01-REPORT`.
