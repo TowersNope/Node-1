@@ -6,4 +6,3 @@ Archive: cicada_v2_release.zip
 
 stage_02: check bot / audio
 
-stage_02: check bot / audio
